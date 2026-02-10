@@ -1,0 +1,5 @@
+{
+  "name": "resumeair",
+  "description": "A high-performance, enterprise-grade admin console for managing an AI-powered resume builder, including analytics, user management, and AI monitoring.",
+  "requestFramePermissions": []
+}
